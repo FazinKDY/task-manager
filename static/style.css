@@ -88,3 +88,17 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+.delete-btn {
+    margin-left: auto;
+    padding: 4px 10px;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    background: #fef2f2;
+    color: #b91c1c;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #fee2e2;
+}
