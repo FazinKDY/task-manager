@@ -3,9 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <title>task-manager</title>
 </head>
 <body>
-    <h1>Welcome to the Task Manager</h1>
+    <div class="container">
+        <h1>Task Manager</h1>
+        <div class="input-group">
+            <input id="task-input" type="text" placeholder="Enter a new task">
+            <button type="button" id="add-btn">Add Task</button>
+        </div>
+        <div class="board">
+            <section class="task-column">
+                <h2>To Do</h2>
+                <ul id="task-list"></ul>
+            </section>
+            <section class="task-column">
+                <h2>Done</h2>
+                <ul id="done-list"></ul>
+            </section>
+        </div>
+    </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 </html>
