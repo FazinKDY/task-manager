@@ -1,17 +1,12 @@
 [
   {
     "id": 1,
-    "title": "uuu",
+    "title": "chapter 1",
     "done": true
   },
   {
     "id": 2,
-    "title": "hjv",
-    "done": false
-  },
-  {
-    "id": 3,
-    "title": "pytgouy",
+    "title": "European trip",
     "done": false
   }
 ]
